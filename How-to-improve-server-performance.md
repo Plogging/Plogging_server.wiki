@@ -1,4 +1,4 @@
-# Why are our codes separated such as model, controllers, and routers? 
+# Why are codes separated such as model, controllers, and routers? 
 we can test the code easily by using test modules. As we implemented code that way, we only can manage the feature for each with reduced dependency.
 
 
