@@ -9,6 +9,7 @@ These documents are related to Node.js, Database, NPM, and Javascript.
 * [What is MongoDB?](https://www.mongodb.com/what-is-mongodb)
 * [How to flush with DB?](https://gmlwjd9405.github.io/2019/08/07/what-is-flush.html)
 * [How to deal with MySQL error?](https://bobcares.com/blog/error-no-1062/#:~:text=Simply%20put%2C%20error%201062%20is,you%20are%20trying%20to%20insert.&text=MySQL%20cluster%20replication%20tries%20to,rows%20because%20of%20coding%20error.)
+* [MongoDB vs. MySQL](https://www.guru99.com/mongodb-vs-mysql.html#7)
 * [Common commands on Redis in Node.js](https://gist.github.com/leommoore/4704080)
 * [Sequelize - ORM](https://sequelize.org/master/)
 * [Isolation Level](https://suhwan.dev/2019/06/09/transaction-isolation-level-and-lock/)
