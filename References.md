@@ -15,6 +15,7 @@ These documents are related to Node.js, Database, NPM, and Javascript.
 * [Isolation Level](https://suhwan.dev/2019/06/09/transaction-isolation-level-and-lock/)
 * [MyRocks for MariaDB](https://mariadb.com/kb/en/about-myrocks-for-mariadb/#:~:text=MyRocks%20has%202x%20better%20compression,meaning%20you%20use%20less%20space)
 * [MyRocks DB Document](http://myrocks.io/)
+* [InnoDB VS MyRocks](https://minervadb.com/index.php/2018/06/06/a-friendly-comparison-of-innodb-and-myrocks-performance/#How_InnoDB_and_MyRocks_are_different)
 * [What is the Sharding?](https://nesoy.github.io/articles/2018-05/Database-Shard#:~:text=%EA%B0%99%EC%9D%80%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%8A%A4%ED%82%A4%EB%A7%88%EB)
 
 # API
