@@ -2,8 +2,8 @@
 ### User
 
 |api 구분|http method|url|설명|
-|---------|---|--------|------|
-|로그인|post|/auth/sign-in|request body의 social, normal, apple 인증 type을 받아 분기처리|
+|---------|---|-------------|------|
+|로그인|post|/auth/sign-in |request body의 social, normal, apple 인증 type을 받아 분기처리|
 |회원가입|post| /users|
 |회원탈퇴|delete| /users|
 |사용자 정보 확인|get| /users/{id}| 쿼리스트링으로 사용자 아이디 체크(/users/{id}?filter=id와 사용자 정보 조회(/users/{id}?filter=all인지 구분 -> filter 옵션값은 강희님이 고려해서 작성해주세요.
