@@ -1,8 +1,8 @@
 
 ### User
 
-|api 구분|http method|url   |설명|
-|---------|---|-------------|------|
+|api 구분|http method|url|설명|
+|---------|---|-------|------|
 |로그인|post|/auth/sign-in |request body의 social, normal, apple 인증 type을 받아 분기처리|
 |회원가입|post| /users|
 |회원탈퇴|delete| /users|
