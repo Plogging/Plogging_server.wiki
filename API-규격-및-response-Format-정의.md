@@ -2,8 +2,8 @@
 
 |api 구분|http method|url|설명|
 |---------|---|-------|------|
-|로그인|post|/auth/sign-in |request body의 social, normal, apple 인증 type을 받아 분기처리|
-|사용자 로그아웃|get|/auth/sign-out|
+|로그인|post| /auth/sign-in |request body의 social, normal, apple 인증 type을 받아 분기처리|
+|사용자 로그아웃|get| /auth/sign-out|
 
 ### User
 
@@ -11,8 +11,9 @@
 |---------|---|-------|------|
 |회원가입|post| /users|
 |회원탈퇴|delete| /users|
+|사용자 아이디 가입 확인|get| /users/check?id=ganghee123|
 |사용자 정보 확인|get| /users?id=ganghee123|
-|사용자 정보 변경|put|/users |request body의 name, image, password, password-temp type으로 구분|
+|사용자 정보 변경|put| /users |request body의 name, image, password, password-temp type으로 구분|
 
 
 ### Plogging
