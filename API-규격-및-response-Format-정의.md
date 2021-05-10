@@ -33,7 +33,7 @@
 
 response 형식
   - rc : Custom rcCode 정의 필요
-  - rc : response message
+  - rcmsg : response message
   - meta : data에 대한 설명이 필요할 때 작성, 없으면 빈 객체
   - data : response data
     - 값이 여러개일 경우(getMany) JSonArray로 return
