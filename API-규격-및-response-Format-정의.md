@@ -11,7 +11,7 @@
 |---------|---|-------|------|
 |회원가입|post| /users|
 |회원탈퇴|delete| /users|
-|사용자 아이디 가입 확인|get| /user-check?id=123|
+|사용자 아이디 가입 확인|head| /users/123|
 |사용자 정보 확인|get| /users/123|
 |사용자 정보 변경|put| /users |request body의 name, image, password, password-temp type으로 구분|
 
